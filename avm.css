@@ -1,0 +1,246 @@
+/* Genel Ayarlar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Daha modern font */
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f7; /* Açık ve ferah bir arkaplan */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Başlık (Header) Alanı - Siteye Özel Görünüm */
+header {
+    background-color: #7F00FF; /* Mor Ton (Sihirli Tema) */
+    color: white;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.search-bar input {
+    padding: 10px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    width: 400px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #FFD700; /* Altın Sarısı Vurgu */
+    color: #333;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0;
+}
+
+.cart-info a {
+    margin-left: 20px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.cart-info a:hover {
+    color: #FFD700; /* Altın Sarısı Hover */
+}
+
+/* Ana İçerik Kapsayıcısı */
+.content-wrapper {
+    display: flex;
+    padding: 20px;
+}
+
+/* 2. YAN MENÜ UYGULAMASI (CSS Hover ile Alt Menü) */
+.left-menu {
+    width: 250px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-right: 20px;
+}
+
+.left-menu h2 {
+    color: #7F00FF; /* Mor */
+    border-bottom: 3px solid #FFD700; /* Altın Sarısı Çizgi */
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.main-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-item {
+    position: relative;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-item a {
+    color: #333;
+    display: block;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.menu-item a:hover {
+    color: #7F00FF; /* Mor Hover */
+    padding-left: 5px; /* Hafif kaydırma efekti */
+}
+
+/* Alt Menü GİZLEME/GÖSTERME */
+.sub-menu {
+    list-style: none;
+    padding: 5px 0 5px 15px;
+    margin: 5px 0 0 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease-in-out, opacity 0.5s;
+    background-color: #f7f7f7;
+    border-left: 3px solid #FFD700; /* Altın Sarısı Vurgu */
+}
+
+.menu-item:hover .sub-menu {
+    max-height: 300px;
+    opacity: 1;
+}
+
+.sub-menu li a {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+/* Orta İçerik ve Banner */
+.main-content {
+    flex-grow: 1;
+}
+
+.top-banner {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.big-image-container {
+    height: 350px; /* Biraz daha büyük banner */
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.5s ease-in-out;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.thumbnail-bar {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.thumbnail {
+    cursor: pointer;
+    border: 3px solid transparent;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+.thumbnail:hover {
+    border-color: #7F00FF; /* Mor Highlight */
+}
+
+/* 3. YAPRAK UYGULAMASI (Ürün Kartları) */
+.product-list h2 {
+    color: #7F00FF;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Ürünleri yay */
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    text-align: center;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    /* Yaprak uygulaması için hazırlık */
+}
+
+/* Yaprak Uygulaması: Mouse kart üzerine geldiğinde renk/gölge değişimi */
+.product-card.yaprak:hover {
+    border: 1px solid #FFD700; /* Altın Sarısı çerçeve */
+    box-shadow: 0 10px 20px rgba(127, 0, 255, 0.3); /* Mor gölge efekti */
+    transform: translateY(-8px) scale(1.02); /* Daha belirgin bir yükselme ve büyüme */
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-weight: bold;
+    color: #2c3e50;
+    min-height: 45px;
+    font-size: 15px;
+}
+
+.price {
+    color: #E74C3C; /* Fiyat için Kırmızı Vurgu */
+    font-size: 20px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.tax-info {
+    font-size: 12px;
+    color: #999;
+    font-weight: normal;
+    display: block; /* Yeni satıra indir */
+}
+
+.product-card button {
+    background-color: #7F00FF; /* Mor Buton */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px; /* Yuvarlak kenarlı buton */
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+    background-color: #9933FF;
+}

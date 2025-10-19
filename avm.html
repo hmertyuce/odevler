@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sihirli Teknoloji: Trend Ürünler Burada!</title>
+    <link rel="stylesheet" href="avm.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://via.placeholder.com/30x30/FFD700/000000?text=⭐" alt="Logo" style="vertical-align: middle;">
+            SIHIRLI TEKNO
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Geleceğin Teknolojilerini Ara...">
+            <button>ARA</button>
+        </div>
+        <div class="cart-info">
+            <a href="#">HESABIM</a> | <a href="#">SEPET (3 Ürün)</a>
+        </div>
+    </header>
+
+    <div class="content-wrapper">
+        <aside class="left-menu">
+            <h2>Kategori Sihirleri</h2>
+            <ul class="main-menu">
+                <li class="menu-item">
+                    <a href="#">Akıllı Ev Cihazları</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Robot Süpürgeler</a></li>
+                        <li><a href="#">Akıllı Aydınlatma</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item">
+                    <a href="#">Yüksek Performans PC</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Oyuncu Kasaları</a></li>
+                        <li><a href="#">Ekran Kartları</a></li>
+                        <li><a href="#">RAM ve Depolama</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item">
+                    <a href="#">Ses & Müzik</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Stüdyo Kulaklıklar</a></li>
+                        <li><a href="#">Bluetooth Hoparlörler</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item"><a href="#">Kamera & Drone</a></li>
+                <li class="menu-item"><a href="#">Mobil Yaşam</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <section class="top-banner">
+                <div class="big-image-container">
+                    <div id="main-banner-image" class="banner-image">
+                        </div>
+                </div>
+
+                <div class="thumbnail-bar">
+                    <div class="thumbnail" id="thumb1">
+                        <img src="https://via.placeholder.com/60x40/FF5733/FFFFFF?text=LAPTOP" alt="Laptop Fırsatı">
+                    </div>
+                    <div class="thumbnail" id="thumb2">
+                        <img src="https://via.placeholder.com/60x40/33FF57/FFFFFF?text=S%C3%9CP%C3%9CRGE" alt="Süpürge Kampanyası">
+                    </div>
+                    <div class="thumbnail" id="thumb3">
+                         <img src="https://pxhere.com/tr/photo/934547" alt="Kulaklık İndirimi">
+                    </div>
+                </div>
+            </section>
+
+            <section class="product-list">
+                <h2>⭐ Haftanın Teknoloji Yıldızları</h2>
+                <div class="products">
+                    
+                    <div class="product-card yaprak">
+                        <img src="https://via.placeholder.com/150x150/1ABC9C/FFFFFF?text=Oyuncu+Laptop" alt="Yüksek Performans Laptop">
+                        <p class="product-name">Vortex Pro X Oyuncu Laptop (RTX 4060)</p>
+                        <p class="price">34.999,00 TL <span class="tax-info">+KDV</span></p>
+                        <button>Hemen Keşfet</button>
+                    </div>
+
+                    <div class="product-card yaprak">
+                        <img src="https://via.placeholder.com/150x150/9B59B6/FFFFFF?text=Robot+S%C3%BCp%C3%BCrge" alt="Akıllı Robot Süpürge">
+                        <p class="product-name">Ultra Temiz Akıllı Robot (Lidar Navigasyon)</p>
+                        <p class="price">7.250,00 TL <span class="tax-info">+KDV</span></p>
+                        <button>Hemen Keşfet</button>
+                    </div>
+
+                    <div class="product-card yaprak">
+                        <img src="https://via.placeholder.com/150x150/E74C3C/FFFFFF?text=ANC+Kulakl%C4%B1k" alt="Gürültü Engelleyici Kulaklık">
+                        <p class="product-name">Sessizlik Ultra ANC Kulaklık (40 Saat Pil)</p>
+                        <p class="price">4.899,00 TL <span class="tax-info">+KDV</span></p>
+                        <button>Hemen Keşfet</button>
+                    </div>
+                    
+                    <div class="product-card yaprak">
+                        <img src="https://via.placeholder.com/150x150/3498DB/FFFFFF?text=Ak%C4%B1ll%C4%B1+Saat" alt="Akıllı Saat">
+                        <p class="product-name">Zenith S9 Akıllı Saat (ECG ve Oksijen)</p>
+                        <p class="price">5.150,00 TL <span class="tax-info">+KDV</span></p>
+                        <button>Hemen Keşfet</button>
+                    </div>
+                    
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mainBanner = document.getElementById('main-banner-image');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+
+            // Büyük resimlerin URL'leri (kendi yüksek çözünürlüklü resimlerinizi buraya koyun)
+            const bannerImages = {
+                'thumb1': 'url("https://via.placeholder.com/900x300/FF5733/FFFFFF?text=DEV+KAMPANYA%3A+OYUNCU+LAPTOPLARI+GELD%C4%B0")',
+                'thumb2': 'url("https://via.placeholder.com/900x300/33FF57/000000?text=Evdeki+Yard%C4%B1mc%C4%B1%3A+ROBOT+S%C3%9CP%C3%9CRGELERDE+%C5%9EOK+F%C4%B0YAT")',
+                'thumb3': 'url("https://via.placeholder.com/900x300/3357FF/FFFFFF?text=M%C3%BCzik+%C5%9E%C3%B6leni%3A+KULAKLIKLARDA+%C4%B0NANILMAZ+%C4%B0ND%C4%B0R%C4%B0M")'
+            };
+            
+            // Başlangıç resmini ayarla
+            mainBanner.style.backgroundImage = 'url("https://via.placeholder.com/900x300/7F00FF/FFFFFF?text=SIHIRLI+TEKNO%3A+G%C3%9CN%C3%9CN+%C3%96ZEL+%C3%9CR%C3%9CN%C3%9C")';
+
+            thumbnails.forEach(thumb => {
+                // Fare üzerine geldiğinde resmi değiştir
+                thumb.addEventListener('mouseenter', function() {
+                    const thumbId = this.id;
+                    mainBanner.style.backgroundImage = bannerImages[thumbId];
+                });
+                // Fare çekildiğinde (istersen) başlangıç resmine dön
+                thumb.addEventListener('mouseleave', function() {
+                    mainBanner.style.backgroundImage = 'url("https://via.placeholder.com/900x300/7F00FF/FFFFFF?text=SIHIRLI+TEKNO%3A+G%C3%9CN%C3%9CN+%C3%96ZEL+%C3%9CR%C3%9CN%C3%9C")';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
